@@ -1,6 +1,7 @@
 # BRCGravityController
 
-<img width="1279" height="1741" alt="JFKEJKGJEa3e4gear3r3 - Copy" src="https://github.com/user-attachments/assets/94cfacee-8978-4718-a65c-0bf65f04cbe9" />
+<img width="2858" height="1763" alt="JFKEJKG4545" src="https://github.com/user-attachments/assets/aa2dd1da-f058-493e-be54-2b8b33ba0ea0" />
+
 
 
 
